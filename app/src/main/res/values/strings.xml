@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="button_select_video" translatable="false">Select Video</string>
+</resources>

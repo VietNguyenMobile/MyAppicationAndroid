@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="4dp"
+    android:orientation="vertical">
+
+    <VideoView
+        android:layout_width="match_parent"
+        android:layout_height="500px"
+        android:layout_marginTop="200px"
+        android:id="@+id/content_video_view"
+        />
+
+    <Button
+        android:id="@+id/select_image_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/button_select_video" />
+
+    <Button
+        android:id="@+id/imagePickButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Image pick" />
+
+
+    <Button
+        android:id="@+id/loadVideo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Load Video" />
+
+
+</LinearLayout>
